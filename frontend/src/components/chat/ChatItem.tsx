@@ -14,18 +14,17 @@ type Props = {
 };
 
 const ChatItem = (props: Props) => {
-	
 	const auth = useAuth();
 
 	const botMsg = (
 		<div className={`${styles.parent} ${styles.bot_parent}`}>
 			<div className={`${styles.avatar}`}>
-				<img src={botIcon} alt='chat bot icon'></img>
+				<img src={botIcon} alt='chat bot icon' />
 			</div>
 			<div className={`${styles.msg} markdown-body`}>
-                <ReactMarkdown remarkPlugins={[reactGFM]} rehypePlugins={[rehypeHighlight]}>  
-                    {props.content}
-                </ReactMarkdown>
+				<ReactMarkdown remarkPlugins={[reactGFM]} rehypePlugins={[rehypeHighlight]}>
+					{props.content}
+				</ReactMarkdown>
 			</div>
 		</div>
 	);
@@ -33,8 +32,11 @@ const ChatItem = (props: Props) => {
 	const userMsg = (
 		<div className={`${styles.parent} ${styles.user_parent}`}>
 			<div className={`${styles.avatar} ${styles.user_avatar}`}>
-				{auth?.user?.name[0]}
-				{auth?.user?.name.split(" ")[1][0]}
+				{/* ✅ Safe check for initials */}
+				{auth?.user?.name ? auth.user.name[0] : "U"}
+				{auth?.user?.name && auth.user.name.split(" ")[1]
+					? auth.user.name.split(" ")[1][0]
+					: ""}
 			</div>
 			<div className={styles.msg}>
 				<p>{props.content}</p>

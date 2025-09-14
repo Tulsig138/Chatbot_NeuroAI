@@ -10,7 +10,7 @@ const Logo = () => {
 					<img src={logo} alt='logo' className={styles.logo} />
 				</Link>
 				<p className={styles.logo_p}>
-					<span className={styles.span}>MERN-GPT</span>
+					<span className={styles.span}>NeuroAI</span>
 				</p>
 		</div>
 	);

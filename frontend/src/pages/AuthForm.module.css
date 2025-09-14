@@ -5,6 +5,18 @@
 	justify-content: center;
 	width: 100vw;
 	min-height: 100vh;
+
+	/* ✨ Professional flowing multicolor gradient */
+	background: linear-gradient(270deg, #ff00ff, #93a70c, #12d4a0, #4f4ab1, #4b0082);
+	background-size: 600% 600%;
+	animation: gradientFlow 15s ease infinite;
+}
+
+/* Gradient smooth flow */
+@keyframes gradientFlow {
+	0% { background-position: 0% 50%; }
+	50% { background-position: 100% 50%; }
+	100% { background-position: 0% 50%; }
 }
 
 .parent > div:nth-child(1) {
@@ -24,20 +36,22 @@
 
 .parent > div:nth-child(2) > h2 {
 	font-size: 2.2rem;
+	color: rgb(0, 0, 0); /* better contrast */
 }
 
 .parent > div:nth-child(2) > p {
 	font-style: italic;
 	font-size: 1.1rem;
+	color: #020202;
 }
 
 .parent > div:nth-child(2) > p > a {
-	color: #00fffbb0;
-    transition: transform 0.3s ease-in-out;
+	color: #ff0000b0;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
 }
 
 .parent > div:nth-child(2) > p > a:hover {
-	color: #00fffbdc;
+	color: #37f502dc;
     transform: scale(1.1);
 }
 
@@ -53,19 +67,23 @@
 
 .auth_label {
 	margin: 2%;
+	color: rgb(0, 0, 0);
 }
 
-.button{
+.button {
     box-sizing: border-box;
     border-radius: 10px;
     height: 2.6rem;
     border: 0;
 	width: 100%;
-	background-color: #7476ca;
+	background-color: #909091;
     margin-top: 1.2rem;
     font-size: 1rem;
+	color: rgb(0, 0, 0);
+	cursor: pointer;
+	transition: background 0.3s ease-in-out;
 }
 
 .button:hover {
-	background-color: #6365c7;
+	background-color: #3ce907;
 }

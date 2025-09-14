@@ -19,7 +19,7 @@ const Header = () => {
 	} else {
 		links = (
 			<>
-				<NavigationLink to='/login' text='Sign In'></NavigationLink>
+				<NavigationLink to='/login' text='Login'></NavigationLink>
 				<NavigationLink to='/signup' text='Create an Account'></NavigationLink>
 			</>
 		);

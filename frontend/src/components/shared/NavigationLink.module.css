@@ -3,7 +3,10 @@
 	font-size: 1.2rem;
     padding: 8px 12px ;
     border-radius: 10px;
-    background-color: #00fffb9f;
+ background: linear-gradient(135deg, #00fffb9f, #00e1ff, #00bfff, #d7dadc);
+
+
+
     color: #05101c;
 }
 

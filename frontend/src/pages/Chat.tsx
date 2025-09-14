@@ -148,7 +148,7 @@ const Chat = () => {
 
 	const placeHolder = (
 		<div className={styles.no_msgs}>
-			<h3>GPT 3.5 TURBO</h3>
+			<h1>Neuro AI</h1>
 			<motion.div
 				className={styles.no_msg_logo}
 				variants={variants}
